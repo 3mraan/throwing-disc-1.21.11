@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "throwing-disc:diamond_throwing_disc",
+  "addition": "minecraft:netherite_ingot",
+  "result": {
+    "id": "throwing-disc:netherite_throwing_disc",
+    "count": 1
+  }
+}

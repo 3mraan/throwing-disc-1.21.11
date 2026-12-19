@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "throwing-disc",
+	"version": "1.1.0",
+	"name": "Throwing Disc",
+	"description": "Throwable discs in five tiers (copper to netherite) that fly out, ricochet off walls and return to the thrower like a boomerang.",
+	"authors": [
+		"Nick"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/throwing-disc/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.nick.throwingdisc.ThrowingDisc"
+		],
+		"client": [
+			"com.nick.throwingdisc.client.ThrowingDiscClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
